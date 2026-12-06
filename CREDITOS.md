@@ -3,7 +3,7 @@
 Quase tudo no site é de domínio público ou CC0. As exceções são três músicas em CC BY-SA, que pedem crédito (dado no próprio site e aqui), e as bibliotecas de código, cada uma com a sua licença. Os desenhos de páginas, capa, selo, emblemas e ícones foram feitos no próprio código.
 
 ## Retrato
-- **Guilherme Antônio Bernardes Borges como cavaleiro**: imagem do autor, gerada com o ChatGPT. Usada no frontispício.
+- **Guilherme Antônio Bernardes Borges como cavaleiro**: retrato do autor, usado no frontispício.
 
 ## Peças reais de museu (The Metropolitan Museum of Art, Open Access, CC0)
 Escaneamentos 3D:
